@@ -1,0 +1,37 @@
+.pagemain{
+    width:60%;
+    background-color: rgb(229, 191, 144);
+    margin:70px auto;
+    padding: 20px;
+}
+.pagehead{
+    font-size: 23px;
+    color:black;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+}
+.pageinfo{
+    font-size: 18px;
+    color:black;
+    background-color: white;
+    padding: 10px;
+}
+.pageinfo1{
+    font-size: 18px;
+    color:black;    
+    padding: 10px;
+}
+.infotext{
+    font-style: italic;
+}
+.infotext li{
+    margin-bottom: 15px;    
+}
+.txtcenter{
+    text-align: center;
+    font-style: italic;
+}
+.widthextend{
+    width:95%
+}

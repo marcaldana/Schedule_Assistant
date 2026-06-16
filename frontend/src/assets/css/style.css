@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(250, 248, 245);
+}
+.bgcolor{
+    background-color: antiquewhite;
+}
+.bgcolor1{
+    background-color: rgb(224, 183, 130);
+}
+
+.fcolor{
+    color:white;
+}
+/*--- new design--*/
+/* .bgimage{
+    background-image: url('./assets/images/background.jpg');
+    height:'100vh';
+    margin-top:'-70px';
+    font-size:'50px';
+    background-size: 'cover';
+    background-repeat: 'no-repeat';
+} */

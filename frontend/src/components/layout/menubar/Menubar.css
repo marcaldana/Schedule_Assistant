@@ -1,0 +1,23 @@
+/* .navbar-expand-lg .navbar-nav .nav-link{
+    padding-right:0px;
+    padding-left:0px;
+} */
+.menubg{
+    background-color: white;
+    color: black;
+    /* width: 70%; */
+    text-align: center;
+    border-radius: 5px;
+    padding: 10px 40px;
+    margin-right:10px
+}
+.mar-right{
+    margin-right:20px;
+}
+.txtitalic{
+    font-style: italic;
+    font-size: 35px;
+}
+.floatright{
+    float:right;
+}

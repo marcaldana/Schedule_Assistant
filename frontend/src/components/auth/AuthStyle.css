@@ -1,0 +1,20 @@
+.authmain{
+    width:50%;
+    margin:80px auto;
+    border: 1px solid #ccc;
+    padding: 30px;
+    background-color: black;
+}
+.txtcolor{
+    color:green;
+}
+.txtwhite{
+    color:white;
+}
+.txtcolorred{
+    color:rgb(198, 51, 11);
+}
+.textdecoration{
+    text-decoration: none;
+    padding-left: 5px;
+}
